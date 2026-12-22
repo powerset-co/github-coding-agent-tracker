@@ -11,8 +11,8 @@ The following chart and table are updated automatically by a GitHub Action runni
 
 | Agent       |                      | %      |
 | ----------- | -------------------- | ------ |
-| Claude Code | ████████████████████ | 10.97% |
-| Cursor      |                      | 0.14%  |
+| Claude Code | ████████████████████ | 10.55% |
+| Cursor      |                      | 0.13%  |
 | Devin AI    |                      | 0.02%  |
 
 <!-- recent-table-end -->
