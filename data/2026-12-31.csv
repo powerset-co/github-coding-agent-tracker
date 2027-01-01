@@ -1,0 +1,12 @@
+date,query,count
+2026-12-31,total,27360171
+2026-12-31,claude,2017285
+2026-12-31,copilot,59
+2026-12-31,devin,3213
+2026-12-31,aider,12
+2026-12-31,codex,14
+2026-12-31,opencode,1239
+2026-12-31,cursor_editor,17010
+2026-12-31,cursor_bg,90
+2026-12-31,jules,2
+2026-12-31,amazonq,0
